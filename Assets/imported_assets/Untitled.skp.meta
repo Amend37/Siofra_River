@@ -5,7 +5,7 @@ SketchUpImporter:
   internalIDToNameTable: []
   externalObjects: {}
   materials:
-    materialImportMode: 2
+    materialImportMode: 1
     materialName: 2
     materialSearch: 0
     materialLocation: 1

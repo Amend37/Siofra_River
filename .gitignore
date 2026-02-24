@@ -1,51 +1,61 @@
-# Unity generated folders
+
+
 [Ll]ibrary/
 [Tt]emp/
 [Oo]bj/
 [Bb]uild/
 [Bb]uilds/
 [Ll]ogs/
-[Uu]ser[Ss]ettings/
-[Mm]emoryCaptures/
+UserSettings/
 
-# Ignore large asset packs
-Assets/TerrainTexturesPackFree/
-Assets/*Textures*/
-Assets/*Texture*/
-Assets/*TexturePack*/
-Assets/*Terrain*/
 
-# Keep meta files for tracked assets
-!/[Aa]ssets/**/*.meta
-
-# IDE / OS files
-.vs/
-.gradle/
-.idea/
 *.csproj
+*.unityproj
 *.sln
 *.suo
+*.tmp
 *.user
 *.userprefs
 *.pidb
 *.booproj
 *.svd
-*.pdb
-*.mdb
-*.opendb
-*.VC.db
-.idea/
-*.sln.iml
 
-# OS junk
+
+*.apk
+*.aab
+
+
+
 .DS_Store
 Thumbs.db
 
-# Unity crash reports
-sysinfo.txt
 
-# Addressables cache
-[Aa]ssets/[Aa]ddressableAssetsData/*/*.bin*
+.vscode/
 
-# StreamingAssets (enable only if needed)
-# [Aa]ssets/[Ss]treamingAssets/
+
+
+!Assets/
+!Assets/**
+
+
+*.apk
+*.aab
+*.exe
+*.app
+
+Lab4-SiofraRIver_BurstDebugInformation_DoNotShip/
+VR-SIOFRA_BackUpThisFolder_ButDontShipItWithYourGame/
+
+ComputeCommandBuffer.cs
+IBaseCommandBuffer.cs
+IComputeCommandBuffer.cs
+IRasterCommandBuffer.cs
+IUnsafeCommandBuffer.cs
+RasterCommandBuffer.cs
+UnsafeCommandBuffer.cs
+
+
+
+Assets/TerrainTexturesPackFree/
+Assets/TerrainTexturesPackFree.meta
+.utmp/
